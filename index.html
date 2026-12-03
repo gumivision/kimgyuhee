@@ -55,7 +55,7 @@ button{font:inherit;color:inherit}
 /* ── 히어로 ── */
 .hero{position:relative;background:var(--navy);color:#fff}
 .hero-photo{position:relative;aspect-ratio:392/420;overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.02)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transform:scale(1.02)}
 .hero-photo::after{content:"";position:absolute;inset:0;
   background:linear-gradient(180deg,rgba(16,26,43,0) 38%,rgba(16,26,43,.55) 68%,var(--navy) 100%)}
 .badge{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:16px;z-index:2;display:inline-flex;align-items:center;gap:8px;
@@ -129,6 +129,12 @@ a.item .go{position:relative;z-index:1}
 .book .buy svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .book p{margin:12px 0 0;font-size:14.5px;line-height:1.7;color:rgba(255,255,255,.85)}
 
+/* 찬양사역 */
+.praise{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.praise img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;background:var(--soft)}
+.praise-text{margin-top:16px}
+.praise-text h3{margin:0 0 6px;font-family:var(--serif);font-size:19px;line-height:1.4;color:var(--navy)}
+
 /* 말씀 캐러셀 */
 .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin:0 -20px;padding:2px 20px 8px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
@@ -192,7 +198,7 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#9ca3af}
 <div class="card">
   <header class="hero">
     <div class="hero-photo">
-      <img src="images/hero.jpg" alt="안경을 쓰고 미소 지으며 책에 서명하는 김규희 목사" fetchpriority="high">
+      <img src="images/hero.jpg" alt="회색 재킷을 입고 의자에 앉아 미소 짓는 김규희 목사" fetchpriority="high">
     </div>
     <a class="badge" href="https://www.youtube.com/@구미꿈이있는교회/streams" target="_blank" rel="noopener"><i></i>평일 저녁 8:30 유튜브 라이브</a>
     <div class="ident">
@@ -261,6 +267,18 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#9ca3af}
           </div>
         </div>
       </article>
+    </section>
+
+    <section aria-labelledby="h-praise">
+      <div class="h"><h2 id="h-praise">찬양사역</h2><small>PRAISE</small></div>
+      <div class="praise">
+        <img src="images/praise1.jpg" alt="야외 계단에 앉아 통기타를 연주하며 하늘을 바라보는 김규희 목사" loading="lazy">
+        <img src="images/praise2.jpg" alt="벤치에 앉아 통기타를 곁에 세우고 미소 짓는 김규희 목사" loading="lazy">
+      </div>
+      <div class="praise-text">
+        <h3>기타 한 대로 올려 드리는 찬양</h3>
+        <p class="lead">말씀과 함께 통기타로 찬양을 인도합니다. 예배와 월요밤찬양, 집회 자리에서 함께 부르는 찬양으로 하나님께 영광을 돌립니다.</p>
+      </div>
     </section>
 
     <section aria-labelledby="h-sermon">
